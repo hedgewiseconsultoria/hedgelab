@@ -1,69 +1,69 @@
 {
-  "collectedAtUtc": "2026-12-03T21:08:44.378Z",
+  "collectedAtUtc": "2026-12-09T06:03:29.978Z",
   "summary": [
     {
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-09",
       "reportType": "BVBG.028.02",
       "status": "saved",
-      "archiveFilename": "IN261203.zip",
-      "bytes": 9318976,
-      "sha256": "9abe38b79f4be8688393a6977d7f2f69d23263552fdc1d561c3a7b6064453c70",
-      "officialDownloadUrl": "https://www.b3.com.br/pesquisapregao/download?filelist=IN261203.zip%2C"
+      "archiveFilename": "IN261209.zip",
+      "bytes": 9340701,
+      "sha256": "9923ac0926f4d574a10f24c8b169adfcb2d41ccbb294bd871625d2685cd97261",
+      "officialDownloadUrl": "https://www.b3.com.br/pesquisapregao/download?filelist=IN261209.zip%2C"
     },
     {
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-09",
       "reportType": "BVBG.086.01",
       "status": "unavailable",
-      "reason": "O pacote externo não contém o ZIP interno PR261203.zip."
+      "reason": "O pacote externo não contém o ZIP interno PR261209.zip."
     },
     {
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-09",
       "reportType": "BVBG.187.01",
       "status": "unavailable",
-      "reason": "O pacote externo não contém o ZIP interno SPRD261203.zip."
+      "reason": "O pacote externo não contém o ZIP interno SPRD261209.zip."
     },
     {
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-09",
       "reportType": "B3_MARGIN_MAXIMUM",
       "status": "unavailable",
-      "reason": "O arquivo oficial de margem não contém o ZIP interno MT261203.zip."
+      "reason": "O arquivo oficial de margem não contém o ZIP interno MT261209.zip."
     },
     {
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-08",
       "reportType": "BVBG.028.02",
       "status": "saved",
-      "archiveFilename": "IN261202.zip",
-      "bytes": 18543467,
-      "sha256": "d8bff6fd040a6d1e637b2be14575849d97ae3038d91772baabaa52ab0dbdaf2f",
-      "officialDownloadUrl": "https://www.b3.com.br/pesquisapregao/download?filelist=IN261202.zip%2C"
+      "archiveFilename": "IN261208.zip",
+      "bytes": 18506072,
+      "sha256": "6d116721967863b315f74c769f83f022f4224cce49915463b7104da9bd572be2",
+      "officialDownloadUrl": "https://www.b3.com.br/pesquisapregao/download?filelist=IN261208.zip%2C"
     },
     {
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-08",
       "reportType": "BVBG.086.01",
       "status": "saved",
-      "archiveFilename": "PR261202.zip",
-      "bytes": 9862030,
-      "sha256": "323bb671c80826e3228279c00361a3b0d8663a18d9b692d8cd7d63a19c4a9914",
-      "officialDownloadUrl": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261202.zip%2C"
+      "archiveFilename": "PR261208.zip",
+      "bytes": 9979361,
+      "sha256": "5ffed8b053d9fa01b232e023454605c350bc261b25075787ad1b2f57b917e687",
+      "officialDownloadUrl": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261208.zip%2C"
     },
     {
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-08",
       "reportType": "BVBG.187.01",
       "status": "saved",
-      "archiveFilename": "SPRD261202.zip",
-      "bytes": 123008,
-      "sha256": "ee01ed7e9718542b86791342ac028ed79023dc5f132b4c5890a3f74a87b924bf",
-      "officialDownloadUrl": "https://www.b3.com.br/pesquisapregao/download?filelist=SPRD261202.zip%2C"
+      "archiveFilename": "SPRD261208.zip",
+      "bytes": 131698,
+      "sha256": "6480044e8a2ad5b88a8a119270244b3fc95d2bd6b0812c680ddbba819df99254",
+      "officialDownloadUrl": "https://www.b3.com.br/pesquisapregao/download?filelist=SPRD261208.zip%2C"
     },
     {
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-08",
       "reportType": "B3_MARGIN_MAXIMUM",
       "status": "saved",
-      "archiveFilename": "MT261202.zip",
-      "bytes": 4202176,
-      "sha256": "9f7b95a717add3e6c185f716f3740beac30aba06cb55c39ce8b554bb30812235",
-      "officialDownloadUrl": "https://www.b3.com.br/pesquisapregao/download?filelist=MT261202.zip%2C",
-      "innerBytes": 4206566
+      "archiveFilename": "MT261208.zip",
+      "bytes": 4141646,
+      "sha256": "cf3a8d2b2ca162fde048b1eecace069af0e5daaa01fa59a3952228b9ec2370a8",
+      "officialDownloadUrl": "https://www.b3.com.br/pesquisapregao/download?filelist=MT261208.zip%2C",
+      "innerBytes": 4146214
     }
   ]
 }
